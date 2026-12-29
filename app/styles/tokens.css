@@ -1,0 +1,103 @@
+:root {
+  /* ==========================================================================
+     BRAND COLOR SCALE (Hue ~218deg — preserved from #4473C5)
+     Adjusted shades/tints on the exact same hue to guarantee WCAG 2.2 AA
+     ========================================================================== */
+  --color-brand-50: #eef3fb;
+  --color-brand-100: #d9e4f7;
+  --color-brand-200: #b5cbef;
+  --color-brand-300: #87ace4;
+  --color-brand-400: #5c89d4;
+  --color-brand-500: #4473c5; /* Original brand signature blue */
+  --color-brand-600: #315ba8; /* Primary interactive / text on light (6.65:1 vs white) */
+  --color-brand-700: #244582; /* Hover / high-contrast band (9.48:1 vs white) */
+  --color-brand-800: #1c3566;
+  --color-brand-900: #162a52; /* Deep architectural navy footer (14.2:1 vs white) */
+
+  /* ==========================================================================
+     TINTED NEUTRALS (Cool slate tinted subtly toward brand hue 218deg)
+     ========================================================================== */
+  --color-surface-page: #fafbfd;
+  --color-surface-card: #ffffff;
+  --color-surface-subtle: #f1f5fa;
+  --color-surface-muted: #e5ecf6;
+
+  --color-text-primary: #111827;   /* 17.4:1 vs surface-page */
+  --color-text-secondary: #2e3a4e; /* 11.1:1 vs surface-page */
+  --color-text-muted: #4b5568;     /* 7.15:1 vs surface-page, 6.58:1 vs subtle */
+  --color-text-inverse: #f8fafc;   /* High contrast on dark brand bands */
+  --color-text-inverse-muted: #d2dff2; /* >= 7:1 on brand-900 & >= 5.2:1 on brand-700 */
+
+  --color-border-subtle: #dbe3ef;
+  --color-border-default: #bcc8dc;
+  --color-border-strong: #64748b;  /* >= 3:1 UI component boundary */
+
+  /* ==========================================================================
+     SEMANTIC FEEDBACK COLORS (WCAG AA verified)
+     ========================================================================== */
+  --color-success-bg: #ecfdf5;
+  --color-success-text: #065f46;
+  --color-success-border: #6ee7b7;
+
+  --color-error-bg: #fef2f2;
+  --color-error-text: #991b1b;
+  --color-error-border: #fca5a5;
+
+  --color-warning-bg: #fffbeb;
+  --color-warning-text: #92400e;
+  --color-warning-border: #fcd34d;
+
+  /* ==========================================================================
+     TYPOGRAPHY
+     ========================================================================== */
+  --font-display: var(--font-archivo), system-ui, -apple-system, sans-serif;
+  --font-sans: var(--font-public-sans), system-ui, -apple-system, sans-serif;
+
+  /* ==========================================================================
+     SPACING & LAYOUT
+     ========================================================================== */
+  --container-max: 80rem; /* 1280px */
+  --header-height: 4.75rem; /* 76px */
+
+  --space-section-sm: clamp(3rem, 5vw, 4.5rem);
+  --space-section-md: clamp(4rem, 7vw, 6.5rem);
+  --space-section-lg: clamp(5rem, 8vw, 7.5rem);
+
+  /* ==========================================================================
+     BORDER RADIUS
+     ========================================================================== */
+  --radius-sm: 0.375rem;  /* 6px */
+  --radius-md: 0.625rem;  /* 10px */
+  --radius-lg: 1rem;      /* 16px */
+  --radius-xl: 1.25rem;   /* 20px */
+  --radius-pill: 9999px;
+
+  /* ==========================================================================
+     ELEVATION / SHADOWS (Subtle, directional, architectural)
+     ========================================================================== */
+  --shadow-xs: 0 1px 2px rgba(17, 24, 39, 0.05);
+  --shadow-sm: 0 2px 8px -2px rgba(22, 42, 82, 0.08), 0 1px 3px rgba(17, 24, 39, 0.04);
+  --shadow-md: 0 10px 24px -6px rgba(22, 42, 82, 0.12), 0 4px 10px -4px rgba(17, 24, 39, 0.06);
+  --shadow-lg: 0 20px 40px -12px rgba(22, 42, 82, 0.18), 0 8px 16px -8px rgba(17, 24, 39, 0.08);
+  --shadow-focus: 0 0 0 3px rgba(49, 91, 168, 0.35);
+
+  /* ==========================================================================
+     Z-INDEX LAYERS
+     ========================================================================== */
+  --z-base: 0;
+  --z-sticky: 30;
+  --z-drawer-backdrop: 40;
+  --z-drawer: 50;
+  --z-modal: 60;
+  --z-toast: 70;
+  --z-skip: 100;
+
+  /* ==========================================================================
+     MOTION (Durasi interaksi 150-300ms, reveal <= 600ms, exit < enter)
+     ========================================================================== */
+  --duration-fast: 160ms;
+  --duration-base: 240ms;
+  --duration-slow: 500ms;
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out-quint: cubic-bezier(0.83, 0, 0.17, 1);
+}
